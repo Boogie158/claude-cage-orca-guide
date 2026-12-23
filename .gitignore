@@ -1,0 +1,9 @@
+.orca-tmp/
+*.log
+*.bak
+*.tmp
+*.apk
+active-handles.json
+claude-blocked-paths.txt
+.DS_Store
+Thumbs.db

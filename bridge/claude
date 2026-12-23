@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+set -eu
+dir=$(CDPATH='' cd -P -- "$(dirname -- "$0")" && pwd)
+if command -v cygpath >/dev/null 2>&1; then
+    dir=$(cygpath -w "$dir")
+elif command -v wslpath >/dev/null 2>&1; then
+    dir=$(wslpath -w "$dir")
+fi
+export MSYS2_ARG_CONV_EXCL='*'
+exec powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File "$dir/bridge.ps1" shell "$@"

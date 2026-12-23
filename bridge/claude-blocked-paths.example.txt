@@ -1,0 +1,14 @@
+# UTF-8   = exact directory only, + directory and all descendants
+= %USERPROFILE%
+= C:\
+= D:\
+= D:\Orca_project
++ D:\Cage
++ %USERPROFILE%\.ssh
++ %USERPROFILE%\.claude-cage
++ %USERPROFILE%\.claude
++ %USERPROFILE%\AppData
++ C:\Windows
++ C:\Program Files
++ C:\Program Files (x86)
+# + D:\private

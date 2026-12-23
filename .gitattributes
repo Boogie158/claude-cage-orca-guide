@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+bridge/claude text eol=lf
+vm-setup.py text eol=lf
+vm-templates/** text eol=lf
